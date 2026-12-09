@@ -11,49 +11,12 @@
   <meta property="og:url" content="https://os.conjurer.us" />
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- Google Fonts: Instrument Serif, Inter, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
 
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            obsidian: {
-              950: '#06070B',
-              900: '#090A0F',
-              800: '#11131C',
-              700: '#181B28',
-              600: '#232738'
-            },
-            ivory: '#F3EFEA',
-            stone: '#9E9A90',
-            silicon: {
-              cyan: '#00F0FF',
-              dim: 'rgba(0, 240, 255, 0.12)'
-            },
-            alchemy: {
-              amber: '#FFB800',
-              gold: '#D4A359',
-              dim: 'rgba(255, 184, 0, 0.12)'
-            },
-            crimson: '#F43F5E',
-            emerald: '#10B981'
-          },
-          fontFamily: {
-            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace']
-          }
-        }
-      }
-    }
-  </script>
 
   <style>
     :root {
@@ -134,6 +97,7 @@
     ::-webkit-scrollbar-thumb { background: #232738; border-radius: 3px; }
     ::-webkit-scrollbar-thumb:hover { background: #D4A359; }
   </style>
+  <link rel="stylesheet" href="/tw.css">
 </head>
 
 <body class="ruler-grid-bg min-h-screen selection:bg-silicon-cyan/25 selection:text-silicon-cyan relative">
