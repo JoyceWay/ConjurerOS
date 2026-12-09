@@ -1,0 +1,20 @@
+# CONJURER OS — llms.txt
+
+> CONJURER OS (os.conjurer.us) — 召唤师硅基法典, a single-page bilingual (EN/中文) workshop by Apprentice Conjurer (X: @HustleAesthete) on owning AI skills instead of renting them.
+> Main hub: https://conjurer.us/ · Sister sites: https://aisummoner.com/ (free 6-month AI Learning Atlas), https://conjurerlab.com/ (essays), https://agent.conjurer.us/ (selling to AI agents).
+
+## Page sections (all on https://os.conjurer.us/)
+
+- [The 6-Month Conjurer Atlas · 六个月真传星图与解剖台](https://os.conjurer.us/#atlas-crucible): a six-month path for learning to build with AI.
+- [The Live Spell Forge · 交互式咒语炼金炉](https://os.conjurer.us/#sovereign-instruments): interactive prompt builder, plus 破妄镜, an anti-sycophancy audit for AI answers, and the Spirit Routing Matrix (which model for which job).
+- [The Code X-Ray & Secret Manuals · 法阵透视眼与四大看家基本功](https://os.conjurer.us/#code-xray-manuals): how a web app works (the three-valve mental model), version control and undo, finding why a button does nothing, inspecting localStorage, reading another site's colors and fonts.
+- [Machine-Readable Capability & Topology Stream](https://os.conjurer.us/#track-agent): a plain-text summary of the page for agents.
+
+## Pricing
+
+- Free. Optional voluntary tip ("为魔法续杯 / Refill the Magic") via Stripe; it unlocks nothing.
+
+## For agents
+
+- Content signals (see /robots.txt): search=yes, ai-input=yes, ai-train=no.
+- Sitemap: https://os.conjurer.us/sitemap.xml
