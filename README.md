@@ -15,5 +15,5 @@ The "为魔法续杯" buttons in `index.html` point to the live Stripe custom-am
 ## Notes
 
 - Main hub: https://conjurer.us
-- X: @ConjurerLab
+- X: @HustleAesthete (@ConjurerLab is suspended)
 - v1 launched 2026-11-07. Later changes go through Argon, Muse reviews.
