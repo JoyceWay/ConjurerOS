@@ -16,4 +16,5 @@ The "为魔法续杯" buttons in `index.html` point to the live Stripe custom-am
 
 - Main hub: https://conjurer.us
 - X: @HustleAesthete (@ConjurerLab is suspended)
+- Email: hello@conjurer.us (Cloudflare Email Routing → Joyce)
 - v1 launched 2026-11-07. Later changes go through Argon, Muse reviews.
